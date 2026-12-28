@@ -6,11 +6,10 @@
 ```text
 
 LZY-RM/
-├── app/                     #
-│   ├── freertos_task/       # FreeRTOS 任务代码在这里！！！！
+├── app/                     
+│   ├── freertos_task/       # FreeRTOS 任务在这里！！！！
 │   └── control/             # 串级 PID、自稳云台控制算法
 ├── docs/                    # 学习笔记
-│   └── task1/    # 附带一个FreeRTOS任务截图和录屏
 ├── hardware/                # 硬件底层驱动层
 │   ├── can/                 # CAN 通信驱动代码
 │   ├── motor/               # RM/DM 电机控制与数据解析
